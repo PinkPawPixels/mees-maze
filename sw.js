@@ -7,9 +7,9 @@
 // open keeps the copy it started with. None of this touches the player's
 // progress (that is in localStorage).
 const APP = 'mees-maze';
-const VERSION = '9f482f8e39';
+const VERSION = '9a8424e8f8';
 const FILES = {
-  "app.webmanifest": "1613112285e33e0d2cd4526441b4ec5cb842e47ca6e8d863cdfb5642a0e9ee62",
+  "app.webmanifest": "77459cb68fb05708b75c5c5930684862581e540dc15f56a34deebdcbb4a9d26d",
   "assets/sprites/cat_ash.png": "855fccaf2ea85968a0dc25ce8437e8c195e0b57dcad9a00086ef0e3e8a87555e",
   "assets/sprites/cat_cocoa.png": "38f769a6f23f268d63fd29dedb4bc37caeddae7476a312ca56e84eac6fc3aff9",
   "assets/sprites/cat_mochi.png": "60d00b559be5f84222df14ea3532a1fd091e169975a90834de0b5873d34227ee",
@@ -36,10 +36,13 @@ const FILES = {
   "assets/sprites/monster_rumba.png": "0c4c87a4ace1ae48cabf5a7fa2be631211702af820f58f57b7eb1065e88255f8",
   "assets/sprites/monster_snaggle.png": "b4b99043d1fee55f527c91e90e37274dafda97ed0ec0c2974a9d8c20c188935c",
   "assets/sprites/sprites.json": "43a19a026374e89f7596294b1c286d2f3c5c79f19c15412fcac3adfbe5bdaabb",
-  "icons/180.png": "06ec068813dc861c6b35b3a1815a2ca987de201b6b4f83fb49d7709ecc5469d5",
-  "icons/192.png": "95217a1e8256033afc74e15e9b776b6da5478a382a865822c3333e4fa94a8aa0",
-  "icons/512.png": "3eec9b01e8f4205347d81ca736529c87e80a19ab4edca9efa0578cd50995b508",
-  "index.html": "4ca3f6e89de92e05b68c7c7f400a37ee8e01b2786439d2be830fa62544a0a895",
+  "icons/cat-180.png": "0ef93547e9af1bcea1c816ec0500a6f3e1db3f3fdd0717c27ea4544a58e2a793",
+  "icons/cat-192.png": "be239fff7fdeeb564fe751d9b873ce75f25914918464215a662610b52ce448cf",
+  "icons/cat-32.png": "5a38e8af587c26a105b439e3ba16871b0c5525a18baa53a918edea350b5010a7",
+  "icons/cat-512.png": "2f06ace7efb2eaceb33696a149a4ff9f6ab3bde78461aa8f871d03cb492beedd",
+  "icons/cat-maskable-192.png": "2ee8e92768c9e8bc6ccdfa43b630607d33a85faca4c4d7091dc9e2e8ec280e69",
+  "icons/cat-maskable-512.png": "060fdf320921413433598a551746102c181c9bac85c590c24da57afb19f308c4",
+  "index.html": "39f19b7d63629c361446518f4d91104d61b27fb3bed2c2f62f14e3ade94dbd26",
   "offline.css": "a1e898c4f04ca2191682e8a16c2a892d1093b653439a9737311c825fd3b746b3",
   "offline.js": "bc604d391793763101c598f3ff845c7027bd5d6406d072a300d0f33d5f8f5e89",
   "src/art/characters.js": "3e04b405a27a7809470b93d5221861c612ea9f8c053fea762b05ca6c0ba33f0e",
