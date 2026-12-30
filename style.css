@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fde4ef;
+  font-family: "Trebuchet MS", "Comic Sans MS", sans-serif;
+  color: #7a2b55;
+}
+
+h1 {
+  margin: 8px 0;
+  font-size: 40px;
+  letter-spacing: 4px;
+}
+
+canvas {
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(122, 43, 85, 0.25);
+  background: #fff7fb;
+  max-width: 96vw;
+}
+
+.help {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* ---------- on-screen buttons (touch screens only, see src/touch.js) ---------- */
+canvas { touch-action: none; } /* the game handles swipes itself */
+#touch-pad, #touch-buttons { position: fixed; bottom: 16px; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+#touch-pad[hidden], #touch-buttons [hidden] { display: none; }
+#touch-pad {
+  left: 12px; width: 156px; height: 156px; border-radius: 50%; touch-action: none;
+  background: rgba(255, 255, 255, 0.55); border: 3px solid rgba(122, 43, 85, 0.55); box-sizing: border-box;
+}
+#touch-pad i { position: absolute; width: 50px; height: 50px; line-height: 50px; text-align: center; font-style: normal; font-size: 26px; color: #d93a7f; pointer-events: none; }
+#touch-pad .up { left: 50px; top: 2px; }
+#touch-pad .down { left: 50px; bottom: 2px; }
+#touch-pad .left { left: 2px; top: 50px; }
+#touch-pad .right { right: 2px; top: 50px; }
+#touch-pad[data-direction="ArrowUp"] .up, #touch-pad[data-direction="ArrowDown"] .down,
+#touch-pad[data-direction="ArrowLeft"] .left, #touch-pad[data-direction="ArrowRight"] .right { background: #ff8fbd; color: #fff; border-radius: 50%; }
+#touch-buttons { right: 12px; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; pointer-events: none; }
+#touch-buttons button {
+  width: 88px; height: 88px; padding: 0; border-radius: 50%; border: 3px solid rgba(122, 43, 85, 0.55); background: rgba(255, 255, 255, 0.7);
+  font: bold 38px "Trebuchet MS", sans-serif; color: #d93a7f; touch-action: none; pointer-events: auto;
+  user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+}
+#touch-buttons button.small, #touch-buttons button.pause { width: 60px; height: 60px; font-size: 26px; }
+#touch-buttons button:active { background: #ff8fbd; color: #fff; }
+/* phone held upright: game at the top, buttons below it */
+@media (pointer: coarse) and (orientation: portrait) { body { justify-content: flex-start; } }

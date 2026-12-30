@@ -1,0 +1,1286 @@
+{
+  "frameSize": 128,
+  "note": "One animation per row. Frame i of a row is at x = i * frameSize, y = row * frameSize. Characters stand with their feet about 92% of the way down the frame.",
+  "sheets": {
+    "mee": {
+      "file": "mee.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "monster_blorp": {
+      "file": "monster_blorp.png",
+      "columns": 4,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 4,
+          "fps": 8
+        },
+        "spit": {
+          "row": 4,
+          "frames": 3,
+          "fps": 8
+        },
+        "wet": {
+          "row": 5,
+          "frames": 2,
+          "fps": 4
+        },
+        "shake": {
+          "row": 6,
+          "frames": 4,
+          "fps": 12
+        }
+      }
+    },
+    "monster_grumple": {
+      "file": "monster_grumple.png",
+      "columns": 4,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 4,
+          "fps": 8
+        },
+        "spit": {
+          "row": 4,
+          "frames": 3,
+          "fps": 8
+        },
+        "wet": {
+          "row": 5,
+          "frames": 2,
+          "fps": 4
+        },
+        "shake": {
+          "row": 6,
+          "frames": 4,
+          "fps": 12
+        }
+      }
+    },
+    "monster_snaggle": {
+      "file": "monster_snaggle.png",
+      "columns": 4,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 4,
+          "fps": 8
+        },
+        "spit": {
+          "row": 4,
+          "frames": 3,
+          "fps": 8
+        },
+        "wet": {
+          "row": 5,
+          "frames": 2,
+          "fps": 4
+        },
+        "shake": {
+          "row": 6,
+          "frames": 4,
+          "fps": 12
+        }
+      }
+    },
+    "monster_fuzzbo": {
+      "file": "monster_fuzzbo.png",
+      "columns": 4,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 4,
+          "fps": 8
+        },
+        "spit": {
+          "row": 4,
+          "frames": 3,
+          "fps": 8
+        },
+        "wet": {
+          "row": 5,
+          "frames": 2,
+          "fps": 4
+        },
+        "shake": {
+          "row": 6,
+          "frames": 4,
+          "fps": 12
+        }
+      }
+    },
+    "monster_rumba": {
+      "file": "monster_rumba.png",
+      "columns": 4,
+      "anims": {
+        "walk_down": {
+          "row": 0,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 2,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 3,
+          "frames": 4,
+          "fps": 8
+        },
+        "spit": {
+          "row": 4,
+          "frames": 3,
+          "fps": 8
+        },
+        "wet": {
+          "row": 5,
+          "frames": 2,
+          "fps": 4
+        },
+        "shake": {
+          "row": 6,
+          "frames": 4,
+          "fps": 12
+        }
+      }
+    },
+    "cat_snow": {
+      "file": "cat_snow.png",
+      "columns": 4,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4
+        },
+        "happy": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        }
+      }
+    },
+    "cat_peach": {
+      "file": "cat_peach.png",
+      "columns": 4,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4
+        },
+        "happy": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        }
+      }
+    },
+    "cat_ash": {
+      "file": "cat_ash.png",
+      "columns": 4,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4
+        },
+        "happy": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        }
+      }
+    },
+    "cat_cocoa": {
+      "file": "cat_cocoa.png",
+      "columns": 4,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4
+        },
+        "happy": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        }
+      }
+    },
+    "cat_mochi": {
+      "file": "cat_mochi.png",
+      "columns": 4,
+      "anims": {
+        "idle": {
+          "row": 0,
+          "frames": 4,
+          "fps": 4
+        },
+        "happy": {
+          "row": 1,
+          "frames": 4,
+          "fps": 8
+        }
+      }
+    },
+    "fireball": {
+      "file": "fireball.png",
+      "columns": 4,
+      "anims": {
+        "fly": {
+          "row": 0,
+          "frames": 4,
+          "fps": 12
+        }
+      }
+    },
+    "door": {
+      "file": "door.png",
+      "columns": 2,
+      "anims": {
+        "locked": {
+          "row": 0,
+          "frames": 1,
+          "fps": 1
+        },
+        "unlocked": {
+          "row": 1,
+          "frames": 2,
+          "fps": 3
+        },
+        "open": {
+          "row": 2,
+          "frames": 1,
+          "fps": 1
+        }
+      }
+    },
+    "icons": {
+      "file": "icons.png",
+      "columns": 1,
+      "anims": {
+        "cat": {
+          "row": 0,
+          "frames": 1,
+          "fps": 1
+        },
+        "shirt": {
+          "row": 1,
+          "frames": 1,
+          "fps": 1
+        },
+        "bag": {
+          "row": 2,
+          "frames": 1,
+          "fps": 1
+        },
+        "heart": {
+          "row": 3,
+          "frames": 1,
+          "fps": 1
+        },
+        "heart_empty": {
+          "row": 4,
+          "frames": 1,
+          "fps": 1
+        },
+        "heart_plus": {
+          "row": 5,
+          "frames": 1,
+          "fps": 1
+        },
+        "coin": {
+          "row": 6,
+          "frames": 1,
+          "fps": 1
+        },
+        "star": {
+          "row": 7,
+          "frames": 1,
+          "fps": 1
+        },
+        "water": {
+          "row": 8,
+          "frames": 1,
+          "fps": 1
+        }
+      }
+    },
+    "mee_boy": {
+      "file": "mee_boy.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_girl_ponytail": {
+      "file": "mee_girl_ponytail.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_girl_long": {
+      "file": "mee_girl_long.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_girl_bob": {
+      "file": "mee_girl_bob.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_girl_curly": {
+      "file": "mee_girl_curly.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_girl_spiky": {
+      "file": "mee_girl_spiky.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_boy_bunches": {
+      "file": "mee_boy_bunches.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_boy_ponytail": {
+      "file": "mee_boy_ponytail.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_boy_long": {
+      "file": "mee_boy_long.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_boy_bob": {
+      "file": "mee_boy_bob.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    },
+    "mee_boy_curly": {
+      "file": "mee_boy_curly.png",
+      "columns": 4,
+      "anims": {
+        "idle_down": {
+          "row": 0,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_up": {
+          "row": 1,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_left": {
+          "row": 2,
+          "frames": 2,
+          "fps": 2
+        },
+        "idle_right": {
+          "row": 3,
+          "frames": 2,
+          "fps": 2
+        },
+        "walk_down": {
+          "row": 4,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_up": {
+          "row": 5,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_left": {
+          "row": 6,
+          "frames": 4,
+          "fps": 8
+        },
+        "walk_right": {
+          "row": 7,
+          "frames": 4,
+          "fps": 8
+        },
+        "spray_down": {
+          "row": 8,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_up": {
+          "row": 9,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_left": {
+          "row": 10,
+          "frames": 2,
+          "fps": 8
+        },
+        "spray_right": {
+          "row": 11,
+          "frames": 2,
+          "fps": 8
+        },
+        "scratch": {
+          "row": 12,
+          "frames": 4,
+          "fps": 6
+        },
+        "jump": {
+          "row": 13,
+          "frames": 4,
+          "fps": 10
+        }
+      }
+    }
+  }
+}

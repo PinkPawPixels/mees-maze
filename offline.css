@@ -1,0 +1,19 @@
+#offline-note {
+  position: fixed; top: 10px; left: 50%; transform: translateX(-50%); z-index: 1000;
+  display: flex; align-items: center; gap: 8px; width: max-content; max-width: 92vw; box-sizing: border-box;
+  padding: 8px 14px; border: 3px solid #4a2340; border-radius: 18px; background: #fff7ea;
+  font: bold 16px "Trebuchet MS", sans-serif; color: #4a2340;
+}
+#offline-note button {
+  padding: 8px 12px; border: 2px solid #4a2340; border-radius: 12px; background: #ff8fbd;
+  font: inherit; color: #fff; cursor: pointer; white-space: nowrap;
+}
+#offline-note button + button { background: #fff; color: #4a2340; }
+
+/* ---------- phones (only in the published game) ---------- */
+@media (pointer: coarse) { .help { display: none; } }
+/* a phone held sideways: the whole game fits on the screen */
+@media (max-height: 700px) {
+  h1, .help { display: none; }
+  canvas { max-height: 98vh; max-height: 98dvh; }
+}

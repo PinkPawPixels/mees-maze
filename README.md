@@ -1,2 +1,3 @@
-# mees-maze
-Mee's Maze: play it in your browser
+# Mee's Maze
+
+Help Mee find her cats in 100 mazes.
